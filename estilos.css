@@ -1,0 +1,614 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Squada+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+:root {
+    --principal: #b400e0;
+    --secondary: #2b2b2b;
+    --black: #000000;
+    --white: #ffffff;
+    --lightergrey: #bebebe;
+    --lightgrey: #838383;
+    --background: #e7e7e7;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url(img2/women.jpg);
+    backdrop-filter: blur(8px); 
+    font-family: "Raleway", sans-serif;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* ESTILOS BASE (MOBILE FIRST) */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2em;
+    background: linear-gradient(to bottom, #000000ab, transparent 80%);
+}
+
+#logo {
+    font-family: "Squada One", sans-serif;
+    color: var(--white);
+    font-size: 2em;
+    text-transform: uppercase;
+}
+
+.top-container {
+    height: 100%;
+}
+
+#portada {
+    background-image: url('img2/women.jpg');
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+}
+
+.nav-items{
+    display: none;
+}
+
+.menu{
+    color: var(--white);
+    font-size: 2em;
+}
+
+#textos {
+    padding: 2em;
+    text-align: center;
+    margin-top: 80%;
+
+    h1 {
+        font-family: "Squada One", sans-serif;
+        font-size: 2.8em;
+        color: var(--white);
+    }
+    
+    p {
+        color: var(--white);
+        font-weight: 400;
+        font-size: 1.5em;
+        display: none;
+    }
+}
+
+.floating-form {
+    margin: 4em 2em;
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    gap: 2.2em;
+    background: var(--principal);
+    color: var(--white);
+    border-radius: 16px;
+    text-align: center;
+
+    h2 { font-size: 2em; }
+    p { display: inline; }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+        font-size: 0.6em;
+    }
+
+    .inputs {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4em;
+
+        input, select {
+            height: 2em;
+            padding: 6px 12px;
+            font-size: 2em;
+            border-radius: 12px;
+            border: none;
+        }
+    }
+
+    button {
+        background-color: var(--black);
+        color: var(--white);
+        border-radius: 24px;
+        font-size: 2em;
+        padding: 0.5em 0;
+        border: none;
+        cursor: pointer;
+    }
+}
+
+#grid-container {
+    width: 100%;
+    padding: 0 2em;
+
+    .grid-item {
+        width: 100%;
+        aspect-ratio: 1;
+    }
+    .grid1 { background-color: var(--lightergrey); }
+    .grid2 {
+        background-image: url('img2/protect\ women\'s\ rights.jpg');
+        background-position: top 2em;
+        background-size: cover;
+    }
+    .grid3 {
+        background-color: var(--principal);
+        text-align: center;
+        color: var(--white);
+        padding: 3em;
+        align-content: center;
+
+        h3 { font-size: 2em; padding-bottom: 0.3em; }
+        p { font-size: 1em; padding-bottom: 2em; }
+        a {
+            border: solid 0.1em var(--white);
+            padding: 0.5em;
+            border-radius: 2em;
+            color: var(--white);
+        }
+    }
+    .grid4 { display: none; }
+    .grid5 { background-color: var(--black); }
+    .grid6 {
+        background-image: url('img2/real\ men\ are\ feminists.jpg');
+        background-position: top 2em;
+        background-size: cover;
+    }
+}
+
+#article-container {
+    width: 100%;
+    padding: 4em 2em;
+
+    h2 {
+        font-size: 2.5em;
+        margin-bottom: 1em;
+        color: var(--white);
+    }
+
+    .articles-grid {
+        display: grid;
+        grid-template-columns: 1fr; 
+        gap: 0.8em; 
+    }
+
+    .article-item {
+        border-radius: 16px;
+        padding: 2em 1.5em;
+        background-color: var(--white);
+        margin-bottom: 2em;
+        align-items: center;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 1.3em;
+
+    }
+
+    .banner{
+            display: none;
+        }
+
+    .article-item:nth-child(4) img,
+.article-item:nth-child(5) img {
+    display: none;
+}
+
+    img {
+        width: 100%;
+        background-size: cover;
+        background-position: center;
+        display: block;    
+        filter: grayscale(1);
+    }
+
+    h3 {
+        font-size: 1.6em;
+        color: var(--black);
+        font-family: "Raleway", sans-serif;
+        font-weight: 700;
+    }
+
+    p {
+        font-size: 1em;
+        color: var(--secondary);
+        line-height: 1;
+    }
+
+    a {
+        border: 2px solid var(--black);
+        border-radius: 3em;
+        padding: 0.7em 2em;
+        color: var(--black);
+        max-width: 30%;
+    }
+}
+footer {
+    width: 100%;
+    background-color: var(--principal);
+    padding: 2.5em 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5em;
+}
+
+.footer-text {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 1.3em;
+    color: var(--white);
+}
+
+.footer-icons {
+    display: flex;
+    gap: 1.5em;
+    align-items: center;
+
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    
+    img {
+        width: 24px;  
+        height: 24px;
+        object-fit: contain; 
+        filter: grayscale(0); 
+    }
+    }
+
+
+
+/* TABLET (min-width: 768px)*/
+@media all and (min-width: 768px) {
+
+    .nav-items{
+    display: block;
+}
+
+a{
+    color: var(--white);
+    font-size: 1em;
+}
+
+.menu{
+    display: none;
+}
+
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        font-weight: bold;
+    
+        a {
+            padding: 0.8em 2.3em;
+            background-color: var(--white);
+            color: var(--principal);
+            border-radius: 25px;
+        }
+
+        a:hover {
+            padding: 0.8em 2.3em;
+            background-color: var(--principal);
+            color: var(--white);
+            border-radius: 25px;
+        }
+    }
+
+    .top-container {
+        position: relative;
+
+        .floating-form {
+            min-width: 400px;
+
+            h2 { font-size: 1.5em; }
+            p {
+                font-size: 0.8;
+            }
+
+            form {
+                flex-direction: row;}
+            .inputs { 
+                display: flex; 
+                flex-direction: row; 
+                align-items: center; 
+                width: 90%;
+
+                input, select {
+                    width: 80%;
+                }
+            }
+            button {
+                width: 20%;
+            }
+        }
+    }
+
+
+    #grid-container {
+        padding: 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "grid1 grid3"
+            "grid2 grid3"
+            "grid4 grid4"
+            "grid5 grid6";
+
+        .grid-item {
+            font-size: 1.4em;
+            align-content: center;
+            aspect-ratio: auto;
+        }
+        .grid1 { grid-area: grid1; aspect-ratio: 1 / 1; }
+        .grid2 { grid-area: grid2; display: flex; justify-content: center; align-items: center; aspect-ratio: 1 / 1; }
+        .grid3 { grid-area: grid3; }
+        .grid4 {
+            display: block;
+            grid-area: grid4;
+            background-color: var(--black);
+            aspect-ratio: 2 / 1;
+            color: var(--white);
+            padding: 4em;
+            align-content: end; 
+
+            h3 { font-size: 1.8em; padding-bottom: 0.5em; }
+        }
+        .grid5 { background-color: var(--secondary); aspect-ratio: 1 / 1; }
+        .grid6 { grid-area: grid6; aspect-ratio: 1 / 1; }
+    }
+
+    #article-container {
+        width: 100%;
+        padding: 4em 2em; 
+
+        .articles-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto auto; 
+            gap: 1.5em;
+            
+            grid-template-areas:
+                "art1 art2"
+                "art3 art4"
+                "art3 art5";
+        }
+
+        .article-item:nth-child(1) { grid-area: art1; }
+        .article-item:nth-child(2) { grid-area: art2; }
+        .article-item:nth-child(3) { grid-area: art3; }
+        .article-item:nth-child(4) { grid-area: art4; }
+        .article-item:nth-child(5) { grid-area: art5; }
+
+        .article-item {
+            margin-bottom: 0; 
+            padding: 1.5em;
+            background-color: var(--white);
+            width: 100%; 
+            
+            height: 100%;
+            max-height: 100%;
+            align-self: stretch;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; 
+            align-items: flex-start;
+            text-align: left;
+            gap: 1em;
+
+            overflow: hidden; 
+        }
+
+        .article-item:nth-child(4),
+        .article-item:nth-child(5) {
+            h3 {
+                font-size: 1.4em;
+                margin-bottom: 0.2em;
+            }
+
+            p {
+                display: -webkit-box;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+
+        .article-img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+        }
+
+        a {
+            max-width: initial;
+            width: fit-content;
+            padding: 0.6em 1.8em;
+        }
+    }
+    
+    .footer-container {
+    justify-content: flex-end;
+    padding: 1em 0;
+    flex-direction: row;
+}
+}
+
+
+
+
+
+@media all and (min-width: 1200px) {
+
+    .top-container {
+        position: static;
+    }
+
+    #portada {
+        position: relative;
+        height: 100vh;
+    }
+
+    #textos {
+        position: absolute;
+        bottom: 3em;
+        left: 4em;
+        margin-top: 0;
+        text-align: left;
+        max-width: 50%;
+
+        p{
+            display: block;
+        }
+    }
+
+    .box-container{
+        position: relative;
+        
+    }
+
+    .top-container{
+
+    .floating-form {
+        position: absolute;
+        right: 8em;
+        bottom: -2em;
+        width: 20%;
+        transform: initial;
+        margin: 0;
+
+        h2 { font-size: 1.7em; }
+        p { font-size: 1.4em; }
+
+        form {
+            flex-direction: column;
+
+            .inputs {
+                flex-direction: column;
+                width: 100%;
+                input, select { height: 100%; width: 100%; }
+            }
+            button { width: 100%; }
+        }
+    }
+
+    }
+
+    nav a {
+        transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    }
+
+    nav a:hover {
+        background-color: var(--principal);
+        color: var(--white);
+        transform: translateY(-2px);
+    }
+
+    #grid-container {
+        width: 100%;
+        display: grid;
+        padding: 0;
+        margin-top: 6em;
+
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-template-areas:
+            "grid1 grid3 grid4 grid4"
+            "grid2 grid3 grid5 grid6";
+
+        .grid-item {
+            width: 100%;
+            height: 100%;
+            font-size: 0.9em;
+            aspect-ratio: auto;
+        }
+        .grid1 { grid-area: grid1; background-color: var(--lightergrey); aspect-ratio: 1 / 1; }
+        .grid2 { grid-area: grid2; background-image: url('img2/protect\ women\'s\ rights.jpg'); background-position: center; background-size: cover; aspect-ratio: 1 / 1; }
+        .grid3 { grid-area: grid3; background-color: var(--principal); padding: 3em 2em; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .grid4 { grid-area: grid4; background-color: var(--black); color: var(--white); padding: 4em; display: flex; flex-direction: column; justify-content: center; }
+        .grid5 { grid-area: grid5; background-color: var(--lightgrey); aspect-ratio: 1 / 1; }
+        .grid6 { grid-area: grid6; background-image: url('img2/real\ men\ are\ feminists.jpg'); background-position: center; background-size: cover; aspect-ratio: 1 / 1; }
+    }
+
+    #article-container {
+        padding: 4em 2em;
+
+        h2 { font-size: 5em; }
+
+        .articles-grid {
+           display: flex;
+           flex-wrap: wrap;
+           justify-content: center;
+        }
+
+        .article-item:nth-child(4) img,
+        .article-item:nth-child(5) img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        .article-item {
+            position: relative;
+            width: 30%;
+            margin-bottom: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: left;
+            align-items: flex-start;
+            height: initial;
+
+            .banner {
+                display: block;
+                padding: 0.8em;
+                overflow: visible;
+                position: absolute;
+                background-color: #b400e0;
+            z-index: 100000;
+        right: 0;
+        top: 1em;
+    color: var(--white);}
+        }
+
+        img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
+        a {
+            max-width: initial;
+            width: fit-content;
+            padding: 0.6em 1.8em;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        a:hover {
+            background-color: var(--black);
+            color: var(--white);
+            border-color: var(--black);
+        }
+    }
+}
